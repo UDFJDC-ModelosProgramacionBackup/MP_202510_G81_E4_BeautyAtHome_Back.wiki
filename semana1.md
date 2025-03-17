@@ -8,9 +8,9 @@
 
 [Diagrama de Clases Inicial Modelo (Alejandro Sánchez).pdf](https://github.com/user-attachments/files/19277727/Diagrama.de.Clases.Alejadro.Sanchez.pdf)
 
-[Glosario de Términos.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
-
 [Diagrama de Clases Modelo (Felipe Cardenas y Alejandro Sánchez).png](https://github.com/user-attachments/assets/812e59b6-de62-475a-980d-41da74699f7a)
 
 [Diagrama de Clases Modelo (Revisado en Grupo).png](https://github.com/user-attachments/assets/6a3ccd1e-7457-4f05-80ce-eb71b02e4d58)
+
+[Glosario de Términos.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
 
