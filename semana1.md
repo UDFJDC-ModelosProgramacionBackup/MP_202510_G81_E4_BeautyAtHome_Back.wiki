@@ -10,4 +10,7 @@
 
 [Glosario de Términos.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
 
-[Diagrama de Clases Modelo (Revisado en Grupo)](https://github.com/user-attachments/assets/04ca9c6d-f844-49af-b47d-03febcd9d61d)
+[Diagrama de Clases Modelo (Felipe Cardenas y Alejandro Sánchez)](https://github.com/user-attachments/assets/812e59b6-de62-475a-980d-41da74699f7a)
+
+[Diagrama de Clases Modelo (Revisado en Grupo)](https://github.com/user-attachments/assets/6a3ccd1e-7457-4f05-80ce-eb71b02e4d58)
+
