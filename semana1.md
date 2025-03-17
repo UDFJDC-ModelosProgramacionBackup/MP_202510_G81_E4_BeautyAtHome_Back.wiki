@@ -14,3 +14,4 @@
 
 [Glosario de Términos y Preguntas.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
 
+[Diagrama de Clasese Inicial Modelo (felipe Rincon y ladi martinez).pdf](https://github.com/user-attachments/files/19279120/Diagrama.de.Clasese.Inicial.Modelo.felipe.Rincon.y.ladi.martinez.pdf)
