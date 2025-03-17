@@ -12,5 +12,5 @@
 
 [Diagrama de Clases Modelo (Revisado en Grupo).png](https://github.com/user-attachments/assets/6a3ccd1e-7457-4f05-80ce-eb71b02e4d58)
 
-[Glosario de Términos.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
+[Glosario de Términos y Preguntas.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
 
