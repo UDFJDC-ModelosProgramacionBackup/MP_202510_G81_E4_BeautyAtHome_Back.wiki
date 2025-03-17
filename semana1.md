@@ -7,3 +7,5 @@
 [DiagramaModelos (Felipe Rincon).pdf](https://github.com/user-attachments/files/19277449/DiagramaModelos.Felipe.Rincon.pdf)
 
 [Diagrama de Clases (Alejadro Sanchez).pdf](https://github.com/user-attachments/files/19277727/Diagrama.de.Clases.Alejadro.Sanchez.pdf)
+
+[Glosario de Términos.pdf](https://github.com/user-attachments/files/19277894/Glosario.de.Terminos.pdf)
