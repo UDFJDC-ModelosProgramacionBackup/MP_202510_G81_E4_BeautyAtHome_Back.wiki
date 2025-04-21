@@ -1,1 +1,6 @@
-![eldiagrama](https://github.com/user-attachments/assets/ef035703-2ae7-4554-8a0d-b8f0ca4bcd93)
+
+
+| Columna 1 | Columna 2 | Columna 3 |
+|-----------|-----------|-----------|
+| Dato 1    | Dato 2    | Dato 3    |
+| Dato A    | Dato B    | Dato C    |
