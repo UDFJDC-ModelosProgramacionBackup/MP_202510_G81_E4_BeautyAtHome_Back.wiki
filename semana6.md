@@ -1,6 +1,11 @@
-
-
-| Columna 1 | Columna 2 | Columna 3 |
-|-----------|-----------|-----------|
-| Dato 1    | Dato 2    | Dato 3    |
-| Dato A    | Dato B    | Dato C    |
+| Clase                  | Acción    | Descripción                                                                                                                                                                                                                                                                                    |
+|------------------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BrandEntity            | Crear     | - name no debe ser nulo ni vacío.  <br> - price ≥ 0. <br> - category no debe ser nulo. <br> - available no debe ser nulo. <br> - Longitud de description ≤ 500 chars (o según requerimiento).                                                                                                 |
+|                        | Actualizar| - id debe existir en BD. <br> - Validar mismas reglas que en Crear. <br> - No se puede cambiar a un category inexistente (si tienes catálogo de categorías).                                                                                                                                |
+|                        | Eliminar  | - No permitir eliminación si exclusiveProducts no está vacío. <br> - Propagar excepción tipo DataIntegrityViolationException.                                                                                                                          |
+| ExclusiveProductEntity | Crear     | - name no nulo ni vacío. <br> - price ≥ 0. <br> - available no nulo. <br> - brand asociado debe existir (Foreign Key válida). <br> - category no vacío.                                                                                                |
+|                        | Actualizar| - id debe existir. <br> - Validar mismas reglas que en Crear. <br> - No se puede reasignar a un brand inexistente.                                                                                                                                     |
+|                        | Eliminar  | - No permitir eliminación si referenceImages no está vacío. <br> - Borrar en cascada las imágenes (si así lo define la política) o rechazar la operación.                                                                                             |
+| ReferenceImageEntity   | Crear     | - url, fileName y contentType no nulos ni vacíos. <br> - uploadDate ≤ fecha actual. <br> - exclusiveProduct debe existir. <br> - Si isMainImage = true, verificar que no haya otra ReferenceImage con isMainImage=true para el mismo producto.                                             |
+|                        | Actualizar| - id debe existir. <br> - Validar mismas reglas que en Crear. <br> - Si se cambia isMainImage a true, desactivar el flag en la anterior imagen principal.                                                                                              |
+|                        | Eliminar  | - Si isMainImage = true, antes de borrar debe marcarse otra imagen como principal o prohibir borrado si es la única. <br> - Si no es principal, permitir borrado libremente.                                                                         |
