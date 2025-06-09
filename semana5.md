@@ -4,7 +4,7 @@
 | Cliente                | Felipe Rincon                    |
 | Servicio               | Felipe Rincon                    |
 | ObservadorAgenda       | Felipe Rincon                    |
-| ImagenDeReferencia     | Alejandro Sanchez                |
+| Imagen                 | Alejandro Sanchez                |
 | ProductoExclusivo      | Alejandro Sanchez                |
 | Marca                  | Alejandro Sanchez                |
 | AreaDeCobertura        | Yolima Martinez                  |
